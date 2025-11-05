@@ -1,0 +1,8 @@
+let
+    integer x.
+in
+    read x;
+    x := 2-1;
+    x := 1+2*x+3*x;
+    write (x/2);
+end

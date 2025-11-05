@@ -1,0 +1,28 @@
+let
+    integer a, b, c.
+in
+    read a;
+    read b;
+    skip;
+    
+    if a > b then
+        c := a;
+        a := b;
+        b := c;
+    else
+        skip;
+    fi;
+    
+    c := 0;
+    while a < (b+1) do
+        if (a/2) * 2 = a
+        then
+            c := c + a;
+        else
+            skip;
+        fi;
+        a := a+1;
+    end;
+    
+    write c;
+end

@@ -1,0 +1,8 @@
+let
+    integer n, x.
+in
+    skip;
+    while 0 do
+        write 1;
+    end;
+end

@@ -1,0 +1,15 @@
+let
+    integer x, s.
+in
+    s := 0;
+    read x;
+    while 1-(x=0) do
+        if x > 0 then
+            s := s + x;
+        else
+            skip;
+        fi;
+        read x;
+    end;
+    write s;
+end

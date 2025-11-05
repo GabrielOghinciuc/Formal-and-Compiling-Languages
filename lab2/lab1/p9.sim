@@ -1,0 +1,7 @@
+let
+    integer n, x.
+in
+    read x;
+    skip;
+    write (123 + x*2 + 3 - 1);
+end

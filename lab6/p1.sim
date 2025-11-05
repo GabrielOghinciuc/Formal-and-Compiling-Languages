@@ -1,0 +1,6 @@
+let
+    integer x,x,y,y.
+in
+    read z; write z;
+ a:=b+c;
+end.
